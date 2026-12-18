@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="appName">forex-indicator</string>
+    <string name="launcherName">forex-indicator</string>
+    <string name="launchUrl">https://app.forexindicator.app/?src=twa</string>
+    <string name="providerAuthority">net.forexindicator.app.fileprovider</string>
+    <string name="assetStatements" translatable="false">
+        [{ \"relation\": [\"delegate_permission/common.handle_all_urls\"], \"target\": { \"namespace\": \"web\", \"site\": \"https://app.forexindicator.app\" } },
+         { \"relation\": [\"delegate_permission/common.handle_all_urls\"], \"target\": { \"namespace\": \"web\", \"site\": \"https://forexindicator.app\" } }]
+    </string>
+    <string-array name="additional_trusted_origins">
+        <item>https://forexindicator.app</item>
+    </string-array>
+</resources>
